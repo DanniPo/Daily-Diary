@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MAP</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string name="app_logo">App Logo</string>
+    <string name="delete_emotion">Delete emotion</string>
+    <string name="happy">Happy</string>
+    <string name="_5_10">5/10</string>
+    <string name="add_new_task">Add new task</string>
+    <string name="task_filter_tabs">Task filter tabs</string>
+</resources>
